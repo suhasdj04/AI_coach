@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Interview Coach</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<h1>AI Interview Coach</h1>
+
+<button onclick="getQuestion()">
+    Get Interview Question
+</button>
+
+<h2 id="question"></h2>
+
+<textarea
+id="answer"
+rows="8"
+placeholder="Enter your answer here">
+</textarea>
+
+<br><br>
+
+<button onclick="submitAnswer()">
+    Evaluate Answer
+</button>
+
+<div id="result"></div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
